@@ -7,6 +7,8 @@ import { AppService } from './app.service.js';
 
 import { validateEnv } from './config/env.schema.js';
 import { HealthModule } from './health/health.module.js';
+import { BanksModule } from './banks/banks.module.js';
+import { CurrenciesModule } from './currencies/currencies.module.js';
 
 @Module({
   imports: [
@@ -20,6 +22,8 @@ import { HealthModule } from './health/health.module.js';
     }),
 
     HealthModule,
+BanksModule,
+CurrenciesModule,
   ],
 
   controllers: [AppController],
